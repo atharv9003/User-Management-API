@@ -162,6 +162,8 @@ Query params: `?page=1&limit=10&status=pending`
 | Method | Endpoint | Auth | Description |
 |---|---|---|---|
 | `GET` | `/` | 👑 Admin | List all users |
+| `POST` | `/` | 👑 Admin | Create a new user |
+| `PUT` | `/:id` | 👑 Admin | Update a user |
 | `DELETE` | `/:id` | 👑 Admin | Delete a user |
 
 ---
